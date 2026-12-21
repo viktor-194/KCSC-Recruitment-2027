@@ -1,4 +1,5 @@
 # Pika2
+## Bài này trong giải mình chỉ làm được Part 1 và sắp ra flag ở Part 2:)), còn Part 3 là sau giải mình mới làm được.
 ## Recon
 - Bài này flag bị cắt ra làm 3 phần và được lấy qua 3 cách khác nhau.
 ### 1. /freeflag
