@@ -77,3 +77,4 @@ function waf_error(string $rawQuery): ?string
 - Dòng `array_pad(explode('=', $part, 2), 2, '');` sẽ tách value trong part thành các cặp key-value; `explode`-tách thành 2 phần dựa trên dấu `=` rồi `array_pad` sẽ tạo 1 mảng 2 phần tử từ kết quả của `explode`.
 - Sau khi tách ra hàm kiểm tra key có là `restore_mode` không, nếu là `restore_mode` nó sẽ kiểm tra tiếp value có là `admin` không.
 - Hàm này sẽ trả về !=null khi value của key `restore_mode` là `admin` và `seen` > 1 (restore_mode xuất hiện 2 lần với vai trò là tham số trên query string).
+- Sau khi truy cập được `restore backups` thì nó nhận 1 base64 
