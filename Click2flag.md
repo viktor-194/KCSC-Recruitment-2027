@@ -100,7 +100,7 @@ app.post("/api/click", (req, res) => {
 - `tier` sẽ nhận `requested` nếu nó là số và nằm trong `TIER`(1, 2, 3, 5, 10), nếu 1 trong 2 sai thì tier được gán là 1.
 - Cuối cùng cộng `tier` vào garden.clicks và gọi `snapshot` để lấy dữ liệu trả về qua response.
 
-### 3. 
+### 3. /api/sync
 ```js
 app.post("/api/sync", (req, res) => {
   const garden = gardenOf(req);
@@ -147,7 +147,7 @@ app.post("/api/sync", (req, res) => {
 
 -----
 
-- Hoặc có thể viết script pythhon đơn giản để thực hiện:
+- Hoặc có thể viết script pythhon đơn giản để thực hiện(phần này mình viết sau giải):
 ```py
 import requests
 
