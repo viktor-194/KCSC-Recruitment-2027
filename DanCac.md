@@ -85,6 +85,6 @@ yushou ~
 > echo "" > '--checkpoint=1'
 ```
 - Tạo 3 file, 2 file có tên là option mình để rỗng vì khi chạy tar nó được coi là option nên không quan trọng nội dung, file a.sh có nội dung là `/readflag` dùng để chạy file `/readflag`.
-- Khi file bắt đầu bằng `--`, nếu có được thêm vào `tar` nó sẽ được tính là option không phải file -> `--checkpoint` chạy kéo theo `--checkpoint-action` chạy -> thực thi file `a.sh` bên trong là lệnh đọc `/readflag` 1 file nhị phân sau khi `/readflag.c` được chạy.
+- Khi file bắt đầu bằng `--`, nếu nó được thêm vào `tar` nó sẽ được tính là option không phải file -> `--checkpoint` chạy kéo theo `--checkpoint-action` chạy -> thực thi file `a.sh` bên trong là lệnh đọc `/readflag` 1 file nhị phân sau khi `/readflag.c` được biên dịch khi build docker.
 - Up cả 3 file lên cùng 1 lúc rồi truy cập `/s/<sid>/backup?debug` để nhận kết quả.
 <img width="1321" height="652" alt="image" src="https://github.com/user-attachments/assets/5b76ec37-292a-476e-abe8-61fd6137e0c7" />
